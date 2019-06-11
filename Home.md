@@ -1,5 +1,3 @@
-Welcome to the PackUpdate wiki!
-
 PackUpdate is a small tool to update Server-Specific Modpacks inside of MultiMC.
 
 ## Getting started
