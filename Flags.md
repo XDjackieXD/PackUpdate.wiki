@@ -12,11 +12,11 @@ mod is only needed on the client and wont be installed on the server
 both this option and ServerOnly is undefined behaviour (In current implementation,
 component with both flags would not be installed on any side)
 
-## `force_overwrite` (TBD: Currently this is default behaviour)
+## `force_overwrite`
 Overwriting of files by this component
 
 PackUpdate will error if a file not maintained by PackUpdate would be overwritten. Setting this option will silently overwrite
-files. For config files this additionally means that any user changes to the config get overwritten each update
+files. For config files this additionally means that any user changes to the config get overwritten each update.
 
 ## `optional`
 Marks this mod as optional.
@@ -28,3 +28,8 @@ Any update will be applied without enabling the mod
 Makes the mod be disabled from MultiMCs perspective
 
 Option is only really useful in combination with Optional. It makes the mod disabled by default, but possible to enable by the user
+
+## `disable_integrity`
+Disables integrity check for this component.
+
+PackUpdate will still ensure all files are there, however it will ignore changes until the server updates the component
