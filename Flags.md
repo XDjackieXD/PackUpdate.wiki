@@ -1,13 +1,13 @@
 Each component can have flags. Not all flags are valid for every component type
 
 ## `server_only`
-mod is only needed on the server and wont be installed on the client
+component is only needed on the server and wont be installed on the client
 
 Setting both this option and ClientOnly is undefined behaviour (In current implementation,
 component with both flags would not be installed on any side)
 
 ## `client_only`
-mod is only needed on the client and wont be installed on the server
+component is only needed on the client and wont be installed on the server
 
 both this option and ServerOnly is undefined behaviour (In current implementation,
 component with both flags would not be installed on any side)
