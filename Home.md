@@ -50,7 +50,7 @@ scripts/mortars.zs
 scripts/rustic.zs
 ```
 
-If you want to set flags for one or more mods you should also add a `flags.packupdate`. This file is a csv with the fields `mod_name` and `flags`. Flags are semicolon-separated like in the pack csv. An example might look like this:
+If you want to set [flags](Flags) for one or more mods you should also add a `flags.packupdate`. This file is a csv with the fields `mod_name` and `flags`. Flags are semicolon-separated like in the pack csv. An example might look like this:
 ```
 OptiFine_1.12.2_HD_U_E3.jar,optional;client_only
 Better Portals,disabled
