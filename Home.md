@@ -22,6 +22,7 @@ Additionally you might want to add Forge. Forge needs special handling and there
 
 An example might look like this:
 ```csv
+Minecraft Forge,1.12.2-14.23.5.2768,,forge
 Configs,2019-07-01,https://example.org/packupdate/configs.zip,config,522209239f70411530f75bdf119312b4223b72770cb3da6034b10e9aa2e203ad
 Resources,2019-07-01,https://example.org/packupdate/resources.zip,resources,f46d6d42b1eb62ea3a6763bc53299a5be1ad4c514d12bac0dc8fed020f5c262e
 AgriCraft,2.12.0-1.12.0-a6,https://example.org/packupdate/mods/AgriCraft-2.12.0-1.12.0-a6.jar,mod,50f12bd84ec29e27f289d09b43012485ccee9e64ebf1c6be56f398c68b066b45,
