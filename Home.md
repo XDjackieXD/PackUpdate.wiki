@@ -42,7 +42,7 @@ Next you need to pick a URL to host your pack at. For purposes of this Guide we 
 
 Once we have reached that state we switch working directory to `/srv/http/example.org/packupdate`. 
 
-If you want to create include resources (like a `servers.dat` or crafttweaker scripts) you should create a file `resources.packupdate`. Inside that file you should list the relative paths of all involved files (wildcards are currently not supported), separated by newlines. An example might look like this:
+If you want to include resources (like a `servers.dat` or crafttweaker scripts) you should create a file `resources.packupdate`. Inside that file you should list the relative paths of all involved files (wildcards are currently not supported), separated by newlines. An example might look like this:
 ```
 servers.dat
 scripts/candles.zs
