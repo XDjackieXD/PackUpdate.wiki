@@ -64,7 +64,7 @@ Once that is done you can run packupdate-gen. It expects two parameters. The fir
 This method has been tested with a git annex/lfs repo to host the pack contents (incl `*.packupdate` files). A cronjob then updates the local on the server repo and regenerates the pack.csv. This leads to a setup where rolling out an update to the pack is a simple git push
 
 ### Creating the Minecraft instance
-Create a new instance in MultiMC and drop the UpdaterUpdater.jar in its directory. Adjust settings as you want (and install forge!). Then set the Pre-Launch hook to `"$INST_DIR/UpdaterUpdater.jar" <url of your csv>`. Now you should launch your game and test if it works. If you want you can opt into beta releases by changing the `beta` value in `$INST_MC_DIR/packupdate/updater.properties` to `true`. Alternatively you can use the PackUpdate jar directly, however this makes updating PackUpdate itself much harder.
+Create a new instance in MultiMC and drop the UpdaterUpdater.jar in its directory. Adjust settings as you want (and install forge!). Then set the Pre-Launch hook to `"$INST_DIR/UpdaterUpdater.jar" <url of your csv>`. Now you should launch your game and test if it works. If you want you can opt into beta releases by changing the `beta` value in `$INST_MC_DIR/packupdate/updater.properties` to `true`. Alternatively you can use the PackUpdate jar in place of the UpdaterUpdater.jar, however this makes updating PackUpdate itself much harder.
 
 ### Exporting the MultiMC instance
 Use MultiMCs feature to export the instance. Make sure to include the following:
