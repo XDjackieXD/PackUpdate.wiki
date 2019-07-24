@@ -38,7 +38,7 @@ Please note that this solution assumes that you host all mods yourself inside a 
 
 You will need to install python and download[`packupdate-gen.py`](https://github.com/XDjackieXD/PackUpdate/blob/master/tools/packupdate-gen.py). In the following i will assume you placed this script in your path (On *nix systems a good place would be `/usr/local/bin/packupdate-gen`).
 
-Next you need to pick a URL to host your pack at. For purposes of this Guide we will use https://example.org/packupdate. Inside of that directory we will host all downloadable files of that pack as well as the metadata. Finally we need to have a working mod pack with all mods, configs and other files. In this example we assume this is located directly within the web root at `/srv/http/example.org/packupdate`. We will locate the pack CSV at `/srv/http/example.org/packupdate/example.pack`. This file however can be somewhere completely different. It can even be on a completely different server.
+Next you need to pick a URL to host your pack at. For purposes of this Guide we will use https://example.org/packupdate. Inside of that directory we will host all downloadable files of that pack as well as the metadata. Finally we need to have a working mod pack with all mods, configs and other files. In this example we assume this is located directly within the web root at `/srv/http/example.org/packupdate`. We will locate the pack CSV at `/srv/http/example.org/packupdate/example.pack`. This file however can be somewhere completely different. The path of this file does not matter, it needs to be web accessible too though.
 
 Once we have reached that state we switch working directory to `/srv/http/example.org/packupdate`. 
 
