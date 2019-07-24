@@ -23,7 +23,31 @@ Additionally you might want to add Forge. Forge needs special handling and there
 Finally the CSV file should be put on some kind of Webserver (Dropbox and similar should work as well).
 
 ### (Alternative 2) Automate building the CSV file for your pack
-TBD.
+Please note that this solution assumes that you host all mods yourself inside a self-contained directory on a webserver.
+
+You will need to install python and download[`packupdate-gen.py`](https://github.com/XDjackieXD/PackUpdate/blob/master/tools/packupdate-gen.py). In the following i will assume you placed this script in your path (On *nix systems a good place would be `/usr/local/bin/packupdate-gen`).
+
+Next you need to pick a URL to host your pack at. For purposes of this Guide we will use https://example.org/packupdate. Inside of that directory we will host all downloadable files of that pack as well as the metadata. Finally we need to have a working mod pack with all mods, configs and other files. In this example we assume this is located directly within the web root at `/srv/http/example.org/packupdate`. We will locate the pack CSV at `/srv/http/example.org/packupdate/example.pack`. This file however can be somewhere completely different. It can even be on a completely different server.
+
+Once we have reached that state we switch working directory to `/srv/http/example.org/packupdate`. 
+
+If you want to create include resources (like a `servers.dat` or crafttweaker scripts) you should create a file `resources.packupdate`. Inside that file you should list the relative paths of all involved files (wildcards are currently not supported), separated by newlines. An example might look like this:
+```
+servers.dat
+scripts/candles.zs
+scripts/mortars.zs
+scripts/rustic.zs
+```
+
+If you want to set flags for one or more mods you should also add a `flags.packupdate`. This file is a csv with the fields `mod_name` and `flags`. Flags are semicolon-separated like in the pack csv. An example might look like this:
+```
+OptiFine_1.12.2_HD_U_E3.jar,optional;client_only
+Better Portals,disabled
+GeographiCraft,server_only
+```
+Please note that OptiFine has its file name as mod name. This is because optifine does not have an mcmod.info in its jar. In that case `packupdate-gen` attempts to guess the name from its file name. This is done by splitting the file name at each dash, then taking all components until the first component that starts with a digit. PackUpdate will then assume that next component to be the version. Since OptiFine does not contain any dashes it will use the entire file name.
+
+Once that is done you can run packupdate-gen. It expects two parameters. The first is the URL at which the pack will be hosted (in particular the contents of the working directory will have to reside at that url). The second parameter is the relative path to the generated pack csv. In our example the call would be `packupdate-gen https://example.org/packupdate example.pack`. The pack is now complete. To update the pack CSV after changing things about the pack just re-run this last step.
 
 ### Creating the Minecraft instance
 Create a new instance in MultiMC and drop the UpdaterUpdater.jar in its directory. Adjust settings as you want (and install forge!). Then set the Pre-Launch hook to `"$INST_DIR/UpdaterUpdater.jar" <url of your csv>`. Now you should launch your game and test if it works. If you want you can opt into beta releases by changing the `beta` value in `$INST_MC_DIR/packupdate/updater.properties` to `true`. Alternatively you can use the PackUpdate jar directly, however this makes updating PackUpdate itself much harder.
