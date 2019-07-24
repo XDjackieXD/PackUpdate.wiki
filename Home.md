@@ -49,6 +49,8 @@ Please note that OptiFine has its file name as mod name. This is because optifin
 
 Once that is done you can run packupdate-gen. It expects two parameters. The first is the URL at which the pack will be hosted (in particular the contents of the working directory will have to reside at that url). The second parameter is the relative path to the generated pack csv. In our example the call would be `packupdate-gen https://example.org/packupdate example.pack`. The pack is now complete. To update the pack CSV after changing things about the pack just re-run this last step.
 
+This method has been tested with a git annex/lfs repo to host the pack contents (incl `*.packupdate` files). A cronjob then updates the local on the server repo and regenerates the pack.csv. This leads to a setup where rolling out an update to the pack is a simple git push
+
 ### Creating the Minecraft instance
 Create a new instance in MultiMC and drop the UpdaterUpdater.jar in its directory. Adjust settings as you want (and install forge!). Then set the Pre-Launch hook to `"$INST_DIR/UpdaterUpdater.jar" <url of your csv>`. Now you should launch your game and test if it works. If you want you can opt into beta releases by changing the `beta` value in `$INST_MC_DIR/packupdate/updater.properties` to `true`. Alternatively you can use the PackUpdate jar directly, however this makes updating PackUpdate itself much harder.
 
