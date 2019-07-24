@@ -20,6 +20,17 @@ The CSV file should contain the following fields for each mod, the config.zip an
 
 Additionally you might want to add Forge. Forge needs special handling and therefore is its own component type. You must also specify the component version, for example (Latest Stable as of the time of this writing) `1.12.2-14.23.5.2768`. Alternatively you can specify a direct download link. This must be the forge installer jar.
 
+An example might look like this:
+```csv
+Configs,522209239f70411530f75bdf119312b4223b72770cb3da6034b10e9aa2e203ad,https://example.org/packupdate/configs.zip,config,522209239f70411530f75bdf119312b4223b72770cb3da6034b10e9aa2e203ad
+Resources,f46d6d42b1eb62ea3a6763bc53299a5be1ad4c514d12bac0dc8fed020f5c262e,https://example.org/packupdate/resources.zip,resources,f46d6d42b1eb62ea3a6763bc53299a5be1ad4c514d12bac0dc8fed020f5c262e
+AgriCraft,2.12.0-1.12.0-a6,https://example.org/packupdate/mods/AgriCraft-2.12.0-1.12.0-a6.jar,mod,50f12bd84ec29e27f289d09b43012485ccee9e64ebf1c6be56f398c68b066b45,
+AppleCore-mc1.12.2,,https://example.org/packupdate/mods/AppleCore-mc1.12.2-3.2.0.jar,mod,be2a1797d44404c6bbddf817385d009a9adb6b9ee84c463f23430ab3e7001c98,
+AppleSkin,1.0.9,https://example.org/packupdate/mods/AppleSkin-mc1.12-1.0.9.jar,mod,9bff732c18adf82c4410a827b35d43b68b979f9ede6c2108b6b97550cf386188,
+AutoRegLib,1.3-29,https://example.org/packupdate/mods/AutoRegLib-1.3-29.jar,mod,0d6e35a11bfd55c65140ff5378c9e96615781663f1935b8256b03c885c221154,
+Bauble Of Undying,1.0.0,https://example.org/packupdate/mods/BaubleOfUndying-1.12-1.0.1.jar,mod,6b9e58e78f5ac54300b49d34253af484ba250f1f89a4e04ccd2c83f653226158,
+Baubles,1.12-1.5.2,https://example.org/packupdate/mods/Baubles-1.12-1.5.2.jar,mod,b32010b2f2778aa1188585e7ead91ad46d4cb2c715f9c778a61848ba7fe51f8d,
+```
 Finally the CSV file should be put on some kind of Webserver (Dropbox and similar should work as well).
 
 ### (Alternative 2) Automate building the CSV file for your pack
