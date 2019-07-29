@@ -32,6 +32,7 @@ AutoRegLib,1.3-29,https://example.org/packupdate/mods/AutoRegLib-1.3-29.jar,mod,
 Bauble Of Undying,1.0.0,https://example.org/packupdate/mods/BaubleOfUndying-1.12-1.0.1.jar,mod,6b9e58e78f5ac54300b49d34253af484ba250f1f89a4e04ccd2c83f653226158,
 Baubles,1.12-1.5.2,https://example.org/packupdate/mods/Baubles-1.12-1.5.2.jar,mod,b32010b2f2778aa1188585e7ead91ad46d4cb2c715f9c778a61848ba7fe51f8d,
 ```
+(Please note that this is only for illustration of the Format. This Pack will actually not launch due to missing dependencies)
 Finally the CSV file should be put on some kind of Webserver (Dropbox and similar should work as well).
 
 ### (Alternative 2) Automate building the CSV file for your pack
