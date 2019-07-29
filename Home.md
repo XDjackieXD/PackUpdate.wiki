@@ -63,7 +63,8 @@ Once that is done you can run packupdate-gen. It expects two parameters. The fir
 
 This method has been tested with a git annex/lfs repo to host the pack contents (incl `*.packupdate` files). A cronjob then updates the local on the server repo and regenerates the pack.csv. This leads to a setup where rolling out an update to the pack is a simple git push
 
-### Creating the Minecraft instance
+### (Alternative 2) Generating the Minecraft instance 
+In order to do this you currently need to specify the Forge version in the pack CSV
 Run packupdate like this:
 ```bash
 java -jar PackUpdate.jar generate --pack-url https://example.org/packupdate --out Pack.zip
