@@ -64,16 +64,15 @@ Once that is done you can run packupdate-gen. It expects two parameters. The fir
 This method has been tested with a git annex/lfs repo to host the pack contents (incl `*.packupdate` files). A cronjob then updates the local on the server repo and regenerates the pack.csv. This leads to a setup where rolling out an update to the pack is a simple git push
 
 ### Creating the Minecraft instance
-Create a new instance in MultiMC and drop the UpdaterUpdater.jar in its directory. Adjust settings as you want (and install forge!). Then set the Pre-Launch hook to `"$INST_DIR/UpdaterUpdater.jar" <url of your csv>`. Now you should launch your game and test if it works. If you want you can opt into beta releases by changing the `beta` value in `$INST_MC_DIR/packupdate/updater.properties` to `true`. Alternatively you can use the PackUpdate jar in place of the UpdaterUpdater.jar, however this makes updating PackUpdate itself much harder.
-
-### Exporting the MultiMC instance
-Use MultiMCs feature to export the instance. Make sure to include the following:
-* `instance.cfg`
-* `mmc-pack.json`
-* `UpdaterUpdater.jar`
-* `packupdate/updater.properties` if you have changed anything
-
-Do _NOT_ include `packupdate/local.json`, or things will break _horribly_
+Run packupdate like this:
+```bash
+java -jar PackUpdate.jar generate --pack-url https://example.org/packupdate --out Pack.zip
+```
+Additional Options you can specify:  
+* `--beta` - Also use beta versions of PackUpdate
+* `--update-url` - API endpoint to use for the selfupdate. Until PackUpdate 3.0 is released, you should specify this parameter with `https://kilobyte22.de/packupdate/versions.json` as an option, if you want to pariticipate in the beta tests
+* `--icon-key` - the name of the icon the instance should have. Custom icons are currently not supported
+* `--java-xms` and `--java-xmx` - the memory options for the instance
 
 ### Setting up the server
 Firstly create a new empty directory for the server to reside in. Change to that directory and run packupdate with the `server` subcommand and the pack URL as parameter. PackUpdate will now install all mods into the current directory. If the pack contains a `forge` component, it will also install Minecraft Forge and the `minecraft_server.*.jar`. Re-Run this command to update the server. If you have a launch script, it can be a good idea to add that command to run before the server launches.
