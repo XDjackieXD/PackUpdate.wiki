@@ -72,6 +72,9 @@ Use MultiMCs feature to export the instance. Make sure to include the following:
 * `mmc-pack.json`
 * `UpdaterUpdater.jar`
 * `packupdate/updater.properties` if you have changed anything
+* `icon.png` if you have set a custom icon
+
+You can include more, but if everything is done correctly this is usually not necessary, as PackUpdate will download everything else
 
 Do _NOT_ include `packupdate/local.json`, or things will break _horribly_
 
