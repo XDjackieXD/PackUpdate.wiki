@@ -3,6 +3,8 @@ PackUpdate is a small tool to update Server-Specific Modpacks inside of MultiMC.
 ## Getting started
 Setting up a server requires you to host a small csv file at any URL. Furthermore you should either host the mods yourself or collect a list of URLs.  
 
+Please note that PackUpdate will derive the final file name of mods from their metadata and not retain the name from the server. If there is a good reason for this, we might add an option for that in the future.
+
 ### (Alternative 1) Building the CSV file for your pack manually
 
 Create a zip file for all of your config files. The config files should reside at the root of the zip file.  
