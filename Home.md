@@ -98,5 +98,5 @@ Firstly create a new empty directory for the server to reside in. Change to that
 
 Example:
 ```
-java -jar UpdaterUpdater.jar server https://example.org/packupdate
+java -jar UpdaterUpdater.jar server https://example.org/packupdate/example.pack
 ```
