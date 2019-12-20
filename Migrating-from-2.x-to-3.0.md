@@ -1,7 +1,7 @@
-# (Alternative 1) Create a new MultiMC instance config
+## (Alternative 1) Create a new MultiMC instance config
 [Follow the relevant step of the getting started guide](https://github.com/XDjackieXD/PackUpdate/wiki#alternative-2-generating-the-minecraft-instance)
 
-# (Alternative 2) Update PackUpdate in-place
+## (Alternative 2) Update PackUpdate in-place
 
 1. Update UpdateUpdater - You can find the latest version at [its own repo](https://github.com/XDjackieXD/PackUpdateUpdater/releases)
 2. Update the Pre-Launch command to have exactly two parameters: `client` and the Pack URL
