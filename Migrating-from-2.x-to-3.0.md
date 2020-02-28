@@ -1,4 +1,4 @@
-## (Alternative 1) Create a new MultiMC instance config
+## (Alternative 1) Create a new MultiMC instance config [Recommended]
 [Follow the relevant step of the getting started guide](https://github.com/XDjackieXD/PackUpdate/wiki#alternative-2-generating-the-minecraft-instance)
 
 ## (Alternative 2) Update PackUpdate in-place
