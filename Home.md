@@ -89,7 +89,7 @@ java -jar PackUpdate.jar generate --pack-url https://example.org/packupdate --ou
 ```
 Additional Options you can specify:  
 * `--beta` - Also use beta versions of PackUpdate
-* `--update-url` - API endpoint to use for the selfupdate. Until PackUpdate 3.0 is released, you should specify this parameter with `https://kilobyte22.de/packupdate/versions.json` as an option, if you want to pariticipate in the beta tests
+* `--update-url` - API endpoint to use for the selfupdate. This was used prior to 2.x to allow testing beta versions with the autoupdater.
 * `--icon-key` - the name of the icon the instance should have. Custom icons are currently not supported
 * `--java-xms` and `--java-xmx` - the memory options for the instance
 
