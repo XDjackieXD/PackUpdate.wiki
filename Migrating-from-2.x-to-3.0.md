@@ -1,7 +1,12 @@
-## (Alternative 1) Create a new MultiMC instance config [Recommended]
+## (Optional) Expanding your Pack file
+You should add a SHA-256 checksum to your entries in the CSV. [More Details](https://github.com/XDjackieXD/PackUpdate/wiki#getting-started). Furthermore you can also add flags. Thats it
+
+## Updating the MultiMC instance
+
+### (Alternative 1) Create a new MultiMC instance config [Recommended]
 [Follow the relevant step of the getting started guide](https://github.com/XDjackieXD/PackUpdate/wiki#alternative-2-generating-the-minecraft-instance)
 
-## (Alternative 2) Update PackUpdate in-place
+### (Alternative 2) Update PackUpdate in-place
 
 1. Update UpdateUpdater - You can find the latest version at [its own repo](https://github.com/XDjackieXD/PackUpdateUpdater/releases)
 2. Update the Pre-Launch command to have exactly two parameters: `client` and the Pack URL
