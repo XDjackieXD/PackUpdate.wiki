@@ -82,7 +82,7 @@ You can include more, but if everything is done correctly this is usually not ne
 Do _NOT_ include `packupdate/local.json`, or things will break _horribly_
 
 ### (Alternative 2) Generating the Minecraft instance 
-In order to do this you currently need to specify the Forge version in the pack CSV
+In order to do this you currently need to specify the Forge version in the pack CSV  
 Run packupdate like this:
 ```bash
 java -jar PackUpdate.jar generate --pack-url https://example.org/packupdate --out Pack.zip
