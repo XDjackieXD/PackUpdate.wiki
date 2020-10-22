@@ -9,7 +9,7 @@ component with both flags would not be installed on any side)
 ## `client_only`
 component is only needed on the client and wont be installed on the server
 
-both this option and ServerOnly is undefined behaviour (In current implementation,
+Setting both this option and ServerOnly is undefined behaviour (In current implementation,
 component with both flags would not be installed on any side)
 
 ## `force_overwrite`
