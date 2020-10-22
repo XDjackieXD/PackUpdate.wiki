@@ -32,4 +32,4 @@ Option is only really useful in combination with Optional. It makes the mod disa
 ## `disable_integrity`
 Disables integrity check for this component.
 
-PackUpdate will still ensure all files are there, however it will ignore changes until the server updates the component
+PackUpdate will still ensure all files are there, however it will ignore changes by the enduser until the server updates the component
