@@ -62,6 +62,8 @@ GeographiCraft,server_only
 ```
 Please note that OptiFine has its file name as mod name. This is because optifine does not have an `mcmod.info` in its jar. In that case `packupdate-gen` attempts to guess the name from its file name. This is done by splitting the file name at each dash, then taking all components until the first component that starts with a digit. PackUpdate will then assume that next component to be the version. Since OptiFine does not contain any dashes it will use the entire file name.
 
+Finally you can also include forge in the pack by creating a file called `forge.packupdate` and putting a full forge version inside of it (like `1.12.2-14.23.5.2854`)
+
 Once that is done you can run packupdate-gen. It expects two parameters. The first is the URL at which the pack will be hosted (in particular the contents of the working directory will have to reside at that url). The second parameter is the relative path to the generated pack csv. In our example the call would be `packupdate-gen https://example.org/packupdate example.pack`. The pack is now complete. To update the pack CSV after changing things about the pack just re-run this last step.
 
 This method has been tested with a git annex/lfs repo to host the pack contents (incl `*.packupdate` files). A cronjob then updates the local on the server repo and regenerates the pack.csv. This leads to a setup where rolling out an update to the pack is a simple git push
