@@ -93,7 +93,7 @@ Additional Options you can specify:
 * `--beta` - Also use beta versions of PackUpdate
 * `--update-url` - API endpoint to use for the selfupdate. This was used prior to 2.x to allow testing beta versions with the autoupdater.
 * `--icon-key` - the name of the icon the instance should have. Custom icons are currently not supported
-* `--java-xms` and `--java-xmx` - the memory options for the instance
+* `--java-xms` and `--java-xmx` - the memory options in megabyte for the instance
 
 ### Setting up the server
 Firstly create a new empty directory for the server to reside in. Change to that directory and run packupdate with the `server` subcommand and the pack URL as parameter. PackUpdate will now install all mods into the current directory. If the pack contains a `forge` component, it will also install Minecraft Forge and the `minecraft_server.*.jar`. Re-Run this command to update the server. If you have a launch script, it can be a good idea to add that command to run before the server launches.
